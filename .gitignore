@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# Data & Models
+dataset/
+X.npy
+y.npy
+*.h5
+!model.h5
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
